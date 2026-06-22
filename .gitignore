@@ -1,0 +1,9 @@
+# Commit only writeups/ and screenshots/ — ignore everything else.
+*
+
+# Re-include the .gitignore itself and the two folders we want to track.
+!.gitignore
+!writeups/
+!writeups/**
+!screenshots/
+!screenshots/**
